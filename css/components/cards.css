@@ -1,0 +1,23 @@
+.cards-grid {
+  text-align: center;
+  display: table-row;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.card-retro {
+  flex: 1;
+  background: #1a1a1a;
+  padding: 30px;
+  border: 1px solid #39ff14;
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid #39ff14;
+  object-fit: cover;
+  margin-bottom: 15px;
+}

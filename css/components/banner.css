@@ -1,0 +1,45 @@
+.banner {
+  position: relative;
+  overflow: hidden;
+  padding: 150px 0;
+  text-align: center;
+  border-bottom: 3px solid #39ff14;
+  background-color: #000;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('../../images/miami-night.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.17;
+  z-index: 0;
+}
+
+.banner .container {
+  position: relative;
+  z-index: 1;
+}
+
+.banner h1 {
+  font-size: 70px;
+  margin: 0;
+}
+
+.btn-terminal {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  border: 2px solid #39ff14;
+  color: #39ff14;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-terminal:hover {
+  background: #39ff14;
+  color: black;
+  box-shadow: 0 0 15px #39ff14;
+}
